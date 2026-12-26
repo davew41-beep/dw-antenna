@@ -4,6 +4,11 @@
 > **Zero cloud. Zero subscriptions. Zero ads. Zero bloat.** Just one self-contained app that replaces **5 separate antenna tools**.
 
 [![Download Latest Release](https://img.shields.io/badge/Download-v1.0%20Official%20(Windows%20x64)-gold?style=for-the-badge)](https://github.com/davew41-beep/dw-antenna/releases/tag/v1.0.0)
+[![Donate on Venmo](https://img.shields.io/badge/Donate-Venmo%20%40Davew41-3D95CE?style=for-the-badge&logo=venmo&logoColor=white)](https://account.venmo.com/u/Davew41)
+
+> **💚 Free to use — Donationware!**  
+> If **DW ANTENNA** saves you hours of math or helps you build a killer Yagi, please consider tipping on Venmo to help support future updates:  
+> **Venmo: [@Davew41](https://account.venmo.com/u/Davew41)**
 
 ![DW ANTENNA 1.0 Official — Live Yagi Designer](screenshots/result.png)
 
