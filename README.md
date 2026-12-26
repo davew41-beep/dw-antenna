@@ -1,9 +1,9 @@
-# 📡 DW ANTENNA 2.1 Official
+# 📡 DW ANTENNA 2.2 Official
 
 > **The All-in-One Windows Yagi-Uda Designer, RF Analyzer, 3D Pattern Viewer, Structural Calculator & CAD Shop Blueprint Generator.**  
 > **Zero cloud. Zero subscriptions. Zero ads. Zero bloat.** Just one self-contained app that replaces **5 separate antenna tools**.
 
-[![Download Latest Release](https://img.shields.io/badge/Download-v2.1%20Official%20(Windows%20x64)-gold?style=for-the-badge)](https://github.com/davew41-beep/dw-antenna/releases/tag/v2.1.0)
+[![Download Latest Release](https://img.shields.io/badge/Download-v2.2%20Official%20(Windows%20x64)-gold?style=for-the-badge)](https://github.com/davew41-beep/dw-antenna/releases/tag/v2.2.0)
 [![Donate on Venmo](https://img.shields.io/badge/Donate-Venmo%20%40Davew41-3D95CE?style=for-the-badge&logo=venmo&logoColor=white)](https://account.venmo.com/u/Davew41)
 
 > **💚 Free to use — Donationware!**  
@@ -102,9 +102,9 @@ Click **`DOCTOR` → `SHOP DRAWING PNG`** to generate a razor-sharp **1800×1220
 
 ## ⬇️ Download (Windows 10 / 11 x64 & Android)
 
-Head to the **[Releases page](https://github.com/davew41-beep/dw-antenna/releases/tag/v2.1.0)**:
-- **`DW-ANTENNA-2.1-Official-win-x64.zip`** — Windows installer (`DW_ANTENNA_Setup.exe`). Checks GitHub automatically on startup; press **`F9`** anytime for a manual update check.
-- **`DW-ANTENNA-2.1-Official.apk`** — Signed Android APK. Checks GitHub automatically on startup or via **`CHECK FOR UPDATES`**.
+Head to the **[Releases page](https://github.com/davew41-beep/dw-antenna/releases/tag/v2.2.0)**:
+- **`DW-ANTENNA-2.2-Official-win-x64.zip`** — Windows installer (`DW_ANTENNA_Setup.exe`). Checks GitHub automatically on startup; press **`F9`** anytime for a manual update check.
+- **`DW-ANTENNA-2.2-Official.apk`** — Signed Android APK. Checks GitHub automatically on startup or via **`CHECK FOR UPDATES`**.
 
 > *Binary release only — no source code is hosted in this repository.*
 
