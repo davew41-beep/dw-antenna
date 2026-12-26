@@ -1,5 +1,18 @@
 # DW ANTENNA — Changelog
 
+## [2.3 Official] — 2026-12-26
+
+### New Features
+- **52 Verified Antennas (+13 New Classic Builds)**: Added **Delta Loop Beam (3-El & 5-El)**, **Cubical Quad Beam (3-El & 4-El)**, **HB9CV (2-El Phased)**, **Tape Measure 2m Yagi (3-El)**, **Flower Pot (Coax Vertical)**, **Super J-Pole (Collinear)**, **ADS-B 1090 MHz Spider**, **QFH Weather Sat (137 MHz)**, **Inverted-L (160/80/40m)**, **Half-Wave Sloper**, and **Carolina Windom (4:1)** — all with vector Build Wizard preview icons and shop blueprint schematics.
+- **Self-Contained HTML Manuals With Embedded Blueprints**: Both **`BUILD WIZARD` → `SAVE PRINTABLE HTML MANUAL`** and **`DOCTOR` → `SAVE PRINT MANUAL`** now embed the full black-ink shop blueprint PNG directly inside the HTML (base64 data URI — print, hit the hardware store, build, done!).
+
+### Fixed & Audited
+- **All 6 Raw-Impedance SWR Bugs Fixed** (`52/52` headless smoke test, `0` unexpected flags): `DeltaLoop` (`¼λ 75Ω` stub → **`1.07:1`**), `QuadLoop` (**`1.11:1`**), `Skyloop` (**`1.07:1`**), `FoldedDipole` (`4:1` → **`1.45:1`**), `OcfWindom` (`4:1` → **`1.05:1`**), `Beverage` (`9:1` → **`1.04:1`**).
+- **Blueprint Schematics & Labels**: Fixed `TapeMeasureYagi` and `Hb9cv` schematic drawings, nudged `DeltaLoop` side labels clear of diagonal wires, fixed `(1Λ)` → `(1λ)`, and updated all headers/footers dynamically to **`2.3`**.
+- **Full XAML Color/Theme Audit**: `17/17` ComboBoxes dark-themed, `0` hardcoded white/black mismatches, all `YagiWizardWindow` buttons styled with `GoldButton` / `SteelButton` (clean `0.42` disabled state), and all stale `1.0`/`2.0` UI version strings updated to **`2.3`**.
+
+---
+
 ## [2.2 Official] — 2026-12-26
 
 ### New Features
