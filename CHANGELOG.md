@@ -1,5 +1,24 @@
 # DW ANTENNA — Changelog
 
+## [2.2 Official] — 2026-12-26
+
+### New Features
+- **Enhanced `STACK` Tab — Live Polar Plot, `+3/+6 dB` Check, Back-Door Warning, Lobe & Polarization Guide**:
+  - **Live `StackPlotControl` polar plot** comparing single Yagi (dashed) vs combined 2-bay / 4-bay array pattern (solid gold) using the exact in-phase array factor.
+  - Tells you immediately whether you hit **`+3 dB`** (2 bays) / **`+6 dB`** (4 bays) or fell short.
+  - Warns about **mutual coupling (`< 0.50 λ`)** and **grating lobes / opening the back door (`> 1.25 λ`)**.
+  - Explains **lobe shape** for vertical vs horizontal stacks, **2 horizontally polarized Yagis** (side-by-side tip-to-tip vs stacked vertically), feed tips (`100 Ω` parallel → `50 Ω`), and **11m CB / 2m / 440** spacing cheat sheet.
+- **One-Button Default Optimize (`Gain with a clean back`)**: First click on **`3 · OPTIMISE`** now optimizes **Gain + Front-to-Back + `1.00:1` SWR** together — no need to run it twice.
+- **Comma-to-Period Input Warning**: Warns and auto-fixes accidental commas in numbers (e.g., `27,025` → `27.025`) in both the main window and `YAGI WIZARD`.
+- **Boom Length & Export Guide** added inside **`YAGI WIZARD` Step 5** and the built-in **`MANUAL`** tab.
+
+### Fixed
+- **Full Screen Layout Overhaul (Screenshot-Verified)**: Moved presets/wizards to Row 0 right, switched Row 1 to a `WrapPanel`, switched all **15 right-side tabs** to a **2-row `WrapPanel`**, widened canvas to `1600 × 960` (`360` / `*` / `460`), and centered the window cleanly inside `WorkAreaDip()`.
+- **Dark-Themed Dropdowns & Disabled Buttons**: Added an implicit `ComboBoxItem` style, `IsSelected` highlight, explicit selection text foreground, `StaysOpen="False"`, and disabled button opacity (`0.42`) across **all 17 dropdowns** and the **`YAGI WIZARD`**.
+- **Removed Duplicate Optimizer Button**: Collapsed the redundant `RUN OPTIMISE` button on the `OPTIMISE` tab so only **`3 · OPTIMISE`** (left panel) triggers optimization.
+
+---
+
 ## [2.1 Official] — 2026-12-26
 
 ### New Features
