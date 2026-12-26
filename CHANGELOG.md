@@ -1,5 +1,24 @@
 # DW ANTENNA — Changelog
 
+## [2.1 Official] — 2026-12-26
+
+### New Features
+- **5-Step `YAGI WIZARD` (top bar)**: Guided step-by-step designer walking users from **1 · Band & `Z0` → 2 · Build Baseline → 3 · Resonate (`X ≈ 0`) → 4 · Optimise & Auto Match (`→ 1.00 SWR`) → 5 · Apply to Main Design**.
+- **One-Click Optimize Pipeline**: Clicking **`3 · OPTIMISE`** or **`RUN OPTIMISE`** automatically runs **`Resonate` → `Optimize pattern` → `Auto-Match → 1.00:1 SWR`** in one click, shows true original → final numbers, and refreshes every plot immediately.
+- **Plain-English Match Recommendations (`DiagnoseMatch`)**: Whenever SWR stops above `1.05:1`, the `OPTIMISE` box, status bar, and `YAGI WIZARD` explain exactly what to change (radiator too long/short, low/high `R`, Hairpin/Gamma, `12.5 Ω` folded dipole, or `75 Ω / 100 Ω`).
+- **New Target `Z0` Presets**: Added **`12.5 Ω (Folded Dipole → 50 Ω)`**, **`25 Ω (Hairpin / 2:1)`**, and **`100 Ω (Stack 2 → 50 Ω)`** alongside `50 Ω` and `75 Ω`, with exact `:0.#` decimal formatting.
+- **Full Windows Narrator / UI Automation Accessibility (`AccessibilityHelper.cs`)**: Spoken names, help text, clean `Tab` stops, and polite live-region announcements across all 6 windows for blind/low-vision users.
+- **Voice Board-Style DPI-Aware Screen Scaling (`WorkAreaDip()`)**: Reads physical work area ÷ DPI scale, clamps to 95%, and keeps all corners on-screen across 1080p, 1440p, 4K, and 125%/150% displays.
+- **Numbered Workflow & Helper Strip**: Renamed `START` → **`RUN OPTIMISE`**, numbered **`2 · RESONATE` → `3 · OPTIMISE` → `4 · AUTO MATCH`**, and added a **`NEXT STEP`** helper strip + step tooltips.
+- **Auto-Update Check (Windows + Android)**: Checks GitHub Releases automatically on startup, plus **`F9`** on Windows and **`CHECK FOR UPDATES`** on Android.
+
+### Fixed
+- **Strict SWR Guard**: `4 · AUTO MATCH` enforces `MaxSwr = StartSwr` (can never raise SWR) and unlocks all elements including the driven element. Non-SWR goals cap at `Math.Max(1.25, StartSwr)` (removed the `+0.15` slack). Verified `1.00:1` SWR across `12.5 Ω`, `50 Ω`, and `100 Ω` in headless smoke tests.
+- **Smith Chart Sweep Curve Bug**: Fixed `BandSweep` not populating `_shown.Sweep*`, so Smith Chart previously showed `Swept points: 0`.
+- **Full US / Metric Unit Parity**: Fixed Gamma Match inputs/labels, Element Taper inputs/defaults/output, telescopic weight (`lb`/`kg`), BOM boom OD, Build Doctor diagnostics/exports, Build Sheet PDF notes/mass, `Summary` / `TxtHint`, and `AllAntennas` formatting.
+
+---
+
 ## [2.0 Official — Auto Match & US Units Update] — 2026-12-26
 
 ### Fixed & Improved
