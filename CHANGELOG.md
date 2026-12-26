@@ -8,6 +8,7 @@
 - **Clearer optimizer readouts & in-app guide**:
   - Added `(before → after)` labeling to both optimizer readouts so `SWR 1.45 → 1.05` is never mistaken for a range.
   - Added a **HOW AUTO MATCH & OPTIMISE WORK** box right inside the `OPTIMISE` tab, updated the left-panel `OPTIMISE` button tooltip, and added a matching **AUTO MATCH & OPTIMISE GUIDE** section to the built-in `MANUAL` tab.
+- **Auto-Update Check (Windows + Android)**: Checks GitHub Releases (`davew41-beep/dw-antenna`) automatically at startup—just like **DW Voice Board**. Press **`F9`** anytime on Windows (or tap **`CHECK FOR UPDATES`** on Android) to check manually.
 - **Full US (`INCHES / FT`) ↔ Metric (`mm / m`) unit parity across every screen & export**:
   - Fixed **Gamma Match** input labels (`ROD DIA`, `SPACING`) and live unit conversion/parsing.
   - Fixed **Element Taper** input defaults (`0.625`, `0.500`, `0.375` in), labels, unit conversion, and `Effective OD` / `Electrical correction` output.
