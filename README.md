@@ -103,8 +103,8 @@ Click **`DOCTOR` → `SHOP DRAWING PNG`** to generate a razor-sharp **1800×1220
 ## ⬇️ Download (Windows 10 / 11 x64 & Android)
 
 Head to the **[Releases page](https://github.com/davew41-beep/dw-antenna/releases/tag/v2.0.0)**:
-- **`DW-ANTENNA-2.0-Official-win-x64.zip`** — Windows installer (`DW_ANTENNA_Setup.exe`)
-- **`DW-ANTENNA-2.0-Official.apk`** — Signed Android APK
+- **`DW-ANTENNA-2.0-Official-win-x64.zip`** — Windows installer (`DW_ANTENNA_Setup.exe`). Checks GitHub automatically on startup; press **`F9`** anytime for a manual update check.
+- **`DW-ANTENNA-2.0-Official.apk`** — Signed Android APK. Checks GitHub automatically on startup or via **`CHECK FOR UPDATES`**.
 
 > *Binary release only — no source code is hosted in this repository.*
 
