@@ -1,0 +1,74 @@
+# DW ANTENNA — Changelog
+
+## [1.0 Official] — 2026-12-25
+
+First official retail-ready release of **DW ANTENNA** — a complete, self-contained Windows x64 Yagi-Uda antenna designer, optimizer, RF analyzer, structural calculator, and CAD blueprint generator.
+
+---
+
+### Major Features — Complete 14-Tab Suite
+
+#### Live Solver & Geometry (`RESULT`, `BAND`, `COAX`, `TABLE`, `STACK`, `OPTIMISE`)
+- **Real-time induced-EMF (mutual impedance) Yagi solver** recalculating gain (`dBi` / `dBd`), front-to-back ratio, feed impedance (`R + jX`), SWR, and E/H polar radiation patterns instantly as you type, drag, or scroll.
+- **Interactive boom editor**: Drag any element to change spacing; scroll the mouse wheel over an element to adjust length. Every analytical tab updates live.
+- **Built-in DL6WU & OWA presets**: `11m CB 1.8λ`, `11m CB 1.2λ`, **`11m CB 0.9λ OWA`** (wideband 50 Ω direct-feed style), **`11m CB 0.45λ (2-el)`**, `10m`, `6m`, `2m`, `70cm`, and `23cm`.
+- **Band Sweep (`BAND`) & Numerical Table (`TABLE`)**: Full frequency sweep plots with drag-to-zoom and right-click reset, plus resistance/reactance chart.
+- **Multi-Bay Stacking (`STACK`)**: Stacking spacing, capture area, and stacking gain calculator.
+- **Auto Optimizer (`OPTIMISE`)**: Live coordinate-search optimizer with target goal selection, progress readout, and early cancel.
+- **Coax Calculator (`COAX`)**: Matched loss, SWR mismatch loss, and actual watts reaching the antenna.
+
+#### Feed Matching (`MATCH`) — Fixed & Expanded
+- **Hairpin (Beta) Match** upgraded to exact **K6STI `YO` / ARRL Antenna Book** L-network equations:
+  - Correctly checks `R >= Z0` and warns clearly that a hairpin can only **step UP** a lower feed resistance (recommending direct feed + 1:1 choke or Gamma Match when `R >= Z0`).
+  - Expanded capacitive-branch trim sweep (`0.30 λ` floor) for reliable convergence.
+  - Displays trimmed driven-element length, **`Q`**, target capacitive **`Xs`**, required shunt **`Xp`**, exact inductance **`L` (nH)**, physical stub length (`in`/`mm`/`λ`), post-match SWR, and shorting-bar tuning direction.
+- **Gamma Match (Grounded Boom)** calculator added:
+  - Computes rod diameter & spacing (automatic defaults if `0`), step-up ratio, asymmetric line `Z`, tap/rod length, series capacitor (`pF`), and approximate **RG-213/RG-8 coax-sleeve length** with tuning tip.
+- **Plain-English Feed Advisor** (`READ THE FEED`).
+
+#### Ground Reflections & Takeoff Angle (`GROUND`) — *New*
+- Real **Fresnel two-ray ground reflection** engine (`εr` and `σ`) with presets for **Average**, **Very Good / Rich Soil**, **Poor / Rocky**, **Salt Water**, and **Perfect Ground**.
+- Supports **Horizontal** and **Vertical** polarization at any height above ground.
+- Crisp vector elevation polar plot (`0°` horizon → `90°` zenith) comparing **free space** (dashed) vs **ground-reflected lobes** (solid cyan), with peak **gain (dBi)**, **takeoff angle (°)**, **ground bonus (dB)**, and **3 dB elevation beamwidth**.
+
+#### Live Vector Smith Chart (`SMITH`) — *New*
+- Constant-resistance (`r = 0.2, 0.5, 1, 2, 5`) and constant-reactance (`x = ±0.2, ±0.5, ±1, ±2, ±5`) grid circles.
+- **SWR 1.5:1** (dashed green) and **SWR 2.0:1** (dotted amber) rings.
+- Live complex `Γ` impedance sweep curve, glowing gold dot at the design frequency, and count of swept points ≤ 1.5:1 / ≤ 2.0:1 SWR.
+
+#### Balun, Choke & Boom Correction (`BALUN`) — *New*
+- **4:1 Half-Wave Coax Balun** cut length & `¼λ` stub from coax velocity factor (`0.66` solid PE, `0.78–0.84` foam, `0.695` PTFE).
+- **1:1 Air-Wound "Ugly" Coax Choke** turns, form diameter, and total coax length by band.
+- **VK5DJ-style Boom-Correction Cut Table** showing `ELEM | POS | RAW | CORR | FINAL CUT` side by side.
+
+#### Build Doctor, K7MEM Gain Builder & Blueprint Suite (`DOCTOR`) — *New*
+- **K7MEM Quick Target-Gain Designer**: Enter target gain in **`dBd`** (`11.8–21.6 dBd`) to auto-size boom length (`2.2–39 λ`), generate the full DL6WU design in 1 click, show **`dBd` + `dBi`**, and estimate the ±3.5% (**7%**) usable bandwidth window.
+- **Auto-Analyze / Find Errors**: Scans for missing/duplicate driven elements, tube collisions/tight spacing, unusual element lengths vs `λ`, thin-boom sag risks, high SWR, and low F/B ratio (`[OK]` / `[WARN]` / `[ERR]`).
+- **6061-T6 Aluminum Weight vs Wall Thickness**: Dropdowns for element & boom wall thickness (`0.035"`–`0.125"`), exact Elements/Boom/Hardware/Total weight (`lb` & `kg`), and **RF skin depth (µm)** proof explaining why wall thickness affects strength/weight rather than gain or SWR.
+- **Turning Radius & Wind Load** (from `dx-antennas.com/yagis/`): Turning radius (`ft` & `m`), projected cylindrical wind-load area (`sq ft`), and wind thrust (`lbs`) at **70 mph** & **90 mph**.
+- **Coax Loss Comparison Table**: Ranks **RG-58**, **RG-8X**, **RG-213/RG-8**, **LMR-240**, **LMR-400**, **LMR-600**, and **7/8" Heliax** at your frequency, run length, and actual SWR.
+- **Feedpoint & Tube Cross-Points**: Exact `90°` boom drill marks, cut lengths, half-element lengths, and `[FEED]` indicator.
+- **White Shop Fabrication Blueprint PNG (`SHOP DRAWING PNG`)**: 1800×1220 black-ink engineering print with vertical element lengths, inter-element spacings, **true CG mast clamp**, coax routing + **`3–5° down` drip loop**, zoomed **`GAMMA DETAILS`** inset (square boom, SO-239, inner coax sleeve, aluminum gamma tube, clamp & spacing), and **`SPECIFICATIONS`** block.
+- **Dark CAD Blueprint PNG (`SAVE PNG BLUEPRINT`)**: 1800×1200 navy CAD overview with scaled top-down drawing, cut list, weight, coax picks, and Build Doctor checks.
+- **Printable HTML Build Manual (`SAVE PRINT MANUAL`)**: Print-ready browser manual (`Ctrl+P`).
+
+#### Interactive 3D Pattern (`3D`) — *New*
+- Pure WPF click-and-drag **3D Radiation Pattern Viewer** (double-click to reset orbit), color-graded from blue (nulls) → cyan (mid) → gold (main forward lobe).
+
+#### Structural, Shopping List (BOM) & Taper (`SHOP`) — *New*
+- **True Center-of-Gravity (CG) Mast Balance Point** weighted by boom, elements, clamps, and feed box (also drives the mast clamp position in the Shop Drawing PNG).
+- **Static 6061-T6 Boom Sag** (Young's modulus `68.9 GPa`, hollow-tube inertia) + automatic **Overhead Truss Calculator** (kingpost height & front/rear guy-wire lengths when sag > `0.5"` or boom > `14 ft`).
+- **Hardware Store Bill of Materials (BOM)**: Greedy bin-packer for **6 ft / 12 ft** aluminum stock sticks to buy (minimizing scrap %), plus clamps, vinyl end caps, stainless bolts, and SO-239 count.
+- **3-Section Telescoping Taper Calculator**: `Center → Mid → Tip` OD effective diameter and electrical cut correction.
+
+#### Built-in User Manual (`MANUAL`) — *New*
+- Full in-app Quick Start, 14-tab guide, blueprint/export overview, and bench tuning tips right inside the app.
+
+---
+
+### UI, Units & Quality Fixes
+- **Prominent US / EU Units Toggle**: Top-bar **`UNITS: [ INCHES / FT ]  [ METRIC (mm / m) ]`** instantly switches every live tab, PDF, PNG blueprint, and manual.
+- **Unobstructed 2-Row Header**: Fixed overlap where buttons hid the title; removed all leftover `"Blue GOOPIS antenna"` / `"BETA 0.x"` evaluation text across `MainWindow.xaml`, `SplashWindow.xaml`, `App.xaml.cs`, and `BuildSheet.cs`.
+- **Cross-Check Exports**: Added **MMANA-GAL (`.maa`)** export (`EXPORT MAA`) right beside **NEC-2 (`.nec`)** (`EXPORT NEC`) and multi-page **PDF Build Sheet** (`MAKE PDF`).
+- **36 C# Format-String Bugs Fixed**: Replaced invalid `:0.1` / `:0.2` format specifiers (which printed literal `1`/`2` digits) with proper `:0.0` / `:0.00` across `MainWindow.xaml.cs`, `GroundPlotControl.cs`, `Radiation3DControl.cs`, and `BuildDoctor.cs`.
+- **Verified**: `0` build warnings, `0` errors (`-warnaserror`), **`60/60` XAML event handlers verified**, **`61/61` headless math checks passed** across `11m CB`, `11m OWA`, `10m`, `6m`, `2m`, and `70cm`, and live launch/clean-exit smoke test passed.
